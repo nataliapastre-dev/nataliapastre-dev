@@ -92,17 +92,18 @@ Gosto de transformar problemas reais em soluções digitais funcionais, organiza
 </div>
 
 
+
 <div align="center">
 
 **Principais conhecimentos:**
 
-- Desenvolvimento de interfaces responsivas.
-- Componentização e gerenciamento de estado.
-- Desenvolvimento de aplicações Web e Mobile.
-- Criação e integração de APIs REST.
-- Programação Orientada a Objetos.
-- Modelagem e manipulação de bancos de dados.
-- Versionamento de código com Git e GitHub.
+Desenvolvimento de interfaces responsivas.<br/>
+Componentização e gerenciamento de estado.<br/>
+Desenvolvimento de aplicações Web e Mobile.<br/>
+Criação e integração de APIs REST.<br/>
+Programação Orientada a Objetos.<br/>
+Modelagem e manipulação de bancos de dados.<br/>
+Versionamento de código com Git e GitHub.
 
 ---
 
@@ -116,9 +117,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Plataforma Full Stack de gestão de pessoas e desempenho para o setor de Manutenção.**
 
-- Gestão de colaboradores, equipes e hierarquia.
-- Avaliações de desempenho e reuniões 1:1.
-- Acompanhamento de ações e regras de negócio.
+Gestão de colaboradores, equipes e hierarquia.<br/>
+Avaliações de desempenho e reuniões 1:1.<br/>
+Acompanhamento de ações e regras de negócio.
 
 **Tecnologias:** Node.js · Fastify · TypeScript · Prisma · SQLite
 
@@ -130,9 +131,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Sistema de gestão de frotas e processos de manutenção.**
 
-- Interface para organização e visualização de informações.
-- Gerenciamento de processos relacionados à frota.
-- Desenvolvimento de funcionalidades de gestão.
+Interface para organização e visualização de informações.<br/>
+Gerenciamento de processos relacionados à frota.<br/>
+Desenvolvimento de funcionalidades de gestão.
 
 **Tecnologias:** React · Java · Spring Boot
 
@@ -142,9 +143,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Sistema de gestão de contratos e indicadores.**
 
-- Organização e gerenciamento de informações.
-- Visualização de indicadores.
-- Implementação de regras de negócio.
+Organização e gerenciamento de informações.<br/>
+Visualização de indicadores.<br/>
+Implementação de regras de negócio.
 
 **Tecnologias:** React · JavaScript
 
@@ -154,9 +155,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Aplicativo mobile para geração e avaliação de senhas.**
 
-- Geração de senhas personalizadas.
-- Avaliação de segurança das senhas.
-- Interface desenvolvida para dispositivos móveis.
+Geração de senhas personalizadas.<br/>
+Avaliação de segurança das senhas.<br/>
+Interface desenvolvida para dispositivos móveis.
 
 **Tecnologias:** React Native · Expo · TypeScript
 
@@ -166,9 +167,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Sistema Web para gestão de pessoas e processos de Recursos Humanos.**
 
-- Organização de informações de colaboradores.
-- Funcionalidades voltadas à gestão de pessoas.
-- Desenvolvimento de interfaces e funcionalidades administrativas.
+Organização de informações de colaboradores.<br/>
+Funcionalidades voltadas à gestão de pessoas.<br/>
+Desenvolvimento de interfaces e funcionalidades administrativas.
 
 **Tecnologias:** React · Desenvolvimento Web
 
@@ -178,9 +179,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Aplicativo mobile para gestão de pessoas.**
 
-- Desenvolvimento de interfaces mobile.
-- Navegação entre telas e componentes.
-- Funcionalidades para dispositivos móveis.
+Desenvolvimento de interfaces mobile.<br/>
+Navegação entre telas e componentes.<br/>
+Funcionalidades para dispositivos móveis.
 
 **Tecnologias:** React Native · Expo
 
@@ -190,9 +191,9 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 **Aplicação Web para pesquisa e descoberta de filmes.**
 
-- Busca e apresentação de informações sobre filmes.
-- Integração com API externa.
-- Desenvolvimento de interface interativa.
+Busca e apresentação de informações sobre filmes.<br/>
+Integração com API externa.<br/>
+Desenvolvimento de interface interativa.
 
 **Tecnologias:** React · JavaScript · API REST
 
@@ -208,14 +209,14 @@ Acredito que a evolução profissional acontece por meio da prática, dos estudo
 
 Atualmente, continuo aprofundando meus conhecimentos em:
 
-- React, TypeScript e React Native.
-- Java e Spring Boot.
-- Node.js e Fastify.
-- APIs REST e integração de sistemas.
-- SQL e modelagem de dados.
-- Arquitetura de software.
-- Clean Code e boas práticas de programação.
-- Deploy e publicação de aplicações.
+React, TypeScript e React Native.<br/>
+Java e Spring Boot.<br/>
+Node.js e Fastify.<br/>
+APIs REST e integração de sistemas.<br/>
+SQL e modelagem de dados.<br/>
+Arquitetura de software.<br/>
+Clean Code e boas práticas de programação.<br/>
+Deploy e publicação de aplicações.
 
 ---
 
@@ -228,6 +229,9 @@ Quero contribuir com equipes de tecnologia, participar do desenvolvimento de sol
 ---
 
 ## 📬 Vamos nos conectar?
+
+</div>
+
 
 </div>
 
