@@ -91,6 +91,9 @@ Gosto de transformar problemas reais em soluções digitais funcionais, organiza
 
 </div>
 
+
+<div align="center">
+
 **Principais conhecimentos:**
 
 - Desenvolvimento de interfaces responsivas.
@@ -195,11 +198,7 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 
 ---
 
-<div align="center">
-
 **Cada projeto representa uma etapa da minha evolução como desenvolvedora, unindo tecnologia, prática e resolução de problemas.**
-
-</div>
 
 ---
 
@@ -229,6 +228,8 @@ Quero contribuir com equipes de tecnologia, participar do desenvolvimento de sol
 ---
 
 ## 📬 Vamos nos conectar?
+
+</div>
 
 <div align="center">
 
