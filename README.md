@@ -51,9 +51,9 @@ Gosto de transformar problemas reais em soluções digitais funcionais, organiza
 
 | Formação | Instituição |
 |---|---|
-| Análise e Desenvolvimento de Sistemas | UniCesumar — Dezembro/2026 |
-| Administração de Empresas | UNIARA — 2014 |
-| Pós-graduação em Gestão Empresarial | UNIARA — 2018 |
+| Análise e Desenvolvimento de Sistemas | UniCesumar|
+| Administração de Empresas | UNIARA |
+| Pós-graduação em Gestão Empresarial | UNIARA  |
 
 ---
 
