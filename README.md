@@ -95,17 +95,6 @@ Gosto de transformar problemas reais em soluções digitais funcionais, organiza
 
 <div align="center">
 
-**Principais conhecimentos:**
-
-Desenvolvimento de interfaces responsivas.<br/>
-Componentização e gerenciamento de estado.<br/>
-Desenvolvimento de aplicações Web e Mobile.<br/>
-Criação e integração de APIs REST.<br/>
-Programação Orientada a Objetos.<br/>
-Modelagem e manipulação de bancos de dados.<br/>
-Versionamento de código com Git e GitHub.
-
----
 
 ## 💻 Projetos em destaque
 
