@@ -110,16 +110,6 @@ Projetos desenvolvidos para aplicar conhecimentos de programação, arquitetura 
 - Backend com Node.js, Fastify e TypeScript.
 - Prisma ORM e SQLite.
 
-<div align="center">
-
-<a href="https://nataliapastre-dev.github.io/gestao-manutencao-fullstack/">
-  <img src="https://img.shields.io/badge/ACESSAR_APLICAÇÃO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://github.com/nataliapastre-dev/gestao-manutencao-fullstack">
-  <img src="https://img.shields.io/badge/VER_REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
 
 ### 02. Fleet Management System (FMS)
 
