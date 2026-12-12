@@ -20,7 +20,11 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Bem-vindo(a)+ao+meu+GitHub!;Desenvolvedora+Full+Stack+Júnior;React+%7C+TypeScript+%7C+Node.js;Java+%7C+Spring+Boot+%7C+React+Native;Negócios+%2B+Tecnologia+%3D+Soluções" alt="Typing SVG"/>
+<div align="center">
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Bem-vindo%28a%29+ao+meu+GitHub%21;Desenvolvedora+Full+Stack+J%C3%BAnior;React+%7C+TypeScript+%7C+Node.js;Java+%7C+Spring+Boot+%7C+React+Native;Neg%C3%B3cios+%2B+Tecnologia+%3D+Solu%C3%A7%C3%B5es" alt="Typing SVG"/>
+</a>
 
 </div>
 
