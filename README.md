@@ -6,7 +6,6 @@
 
 # Natália Baptista Pastre
 
-### Desenvolvedora Full Stack Júnior
 
 **Transformando ideias em soluções digitais através da tecnologia.**
 
