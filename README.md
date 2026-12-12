@@ -1,11 +1,11 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://i.postimg.cc/cCV2cCBL/Banner-de-Desenvolvedora-Full-Stack-Neon.png" width="100%" alt="Natália Baptista Pastre - Desenvolvedora Full Stack Júnior"/>
 
 <br/>
 
 # Natália Baptista Pastre
-
 
 **Transformando ideias em soluções digitais através da tecnologia.**
 
@@ -47,19 +47,25 @@ Gosto de transformar problemas reais em soluções digitais funcionais, organiza
 
 </div>
 
+---
+
+<div align="center">
+
 ## 🎓 Formação acadêmica
 
-| Formação | Instituição |
-|---|---|
-| Análise e Desenvolvimento de Sistemas | UniCesumar|
+| **Formação** | **Instituição** |
+|:---:|:---:|
+| Análise e Desenvolvimento de Sistemas | UniCesumar |
 | Administração de Empresas | UNIARA |
-| Pós-graduação em Gestão Empresarial | UNIARA  |
+| Pós-graduação em Gestão Empresarial | UNIARA |
+
+</div>
 
 ---
 
-## 🚀 Tecnologias e ferramentas
-
 <div align="center">
+
+## 🚀 Tecnologias e ferramentas
 
 ### Front-End
 
@@ -192,6 +198,7 @@ Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile
 **Cada projeto representa uma etapa da minha evolução como desenvolvedora, unindo tecnologia, prática e resolução de problemas.**
 
 </div>
+
 ---
 
 ## 📚 Desenvolvimento contínuo
