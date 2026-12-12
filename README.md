@@ -123,7 +123,6 @@ Acompanhamento de ações e regras de negócio.
 
 **Tecnologias:** Node.js · Fastify · TypeScript · Prisma · SQLite
 
-🔗 [Acessar aplicação](https://nataliapastre-dev.github.io/gestao-manutencao-fullstack/) | [Repositório](https://github.com/nataliapastre-dev/gestao-manutencao-fullstack)
 
 ---
 
