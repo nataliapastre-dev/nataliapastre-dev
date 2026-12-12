@@ -97,56 +97,101 @@ Gosto de transformar problemas reais em soluções digitais funcionais, organiza
 
 ## 💻 Projetos em destaque
 
-Projetos desenvolvidos para aplicar conhecimentos de programação, arquitetura de aplicações, regras de negócio e integração entre tecnologias.
+Projetos desenvolvidos para aplicar conhecimentos em desenvolvimento Web, Mobile e Full Stack, explorando diferentes tecnologias, integrações e regras de negócio.
 
-### 01. Gestão da Manutenção
+---
+
+### 01. 👥 Gestão da Manutenção
 
 **Plataforma Full Stack de gestão de pessoas e desempenho para o setor de Manutenção.**
 
-- Gestão de colaboradores e equipes.
-- Estrutura organizacional e hierarquia.
-- Avaliações de desempenho.
-- Reuniões individuais 1:1 e acompanhamento de ações.
-- Backend com Node.js, Fastify e TypeScript.
-- Prisma ORM e SQLite.
+- Gestão de colaboradores, equipes e hierarquia.
+- Avaliações de desempenho e reuniões 1:1.
+- Acompanhamento de ações e regras de negócio.
 
+**Tecnologias:** Node.js · Fastify · TypeScript · Prisma · SQLite
 
-### 02. Fleet Management System (FMS)
+🔗 [Acessar aplicação](https://nataliapastre-dev.github.io/gestao-manutencao-fullstack/) | [Repositório](https://github.com/nataliapastre-dev/gestao-manutencao-fullstack)
 
-Sistema de gestão de frotas e manutenção.
+---
 
-- Interface desenvolvida com React.
-- Backend com Java e Spring Boot.
-- Organização de informações e processos de manutenção.
+### 02. 🚗 Fleet Management System (FMS)
 
-### 03. SIGICON
+**Sistema de gestão de frotas e processos de manutenção.**
 
-Sistema de gestão de contratos e indicadores.
+- Interface para organização e visualização de informações.
+- Gerenciamento de processos relacionados à frota.
+- Desenvolvimento de funcionalidades de gestão.
 
-- Desenvolvimento com React e JavaScript.
-- Organização e visualização de informações.
-- Aplicação de regras de negócio.
+**Tecnologias:** React · Java · Spring Boot
 
-### 04. BatPass Mobile
+---
 
-Aplicativo de geração e avaliação de senhas.
+### 03. 📊 SIGICON
 
-- React Native e Expo.
-- TypeScript.
-- Interface mobile e lógica de geração de senhas.
+**Sistema de gestão de contratos e indicadores.**
 
-### 05. SynerRH
+- Organização e gerenciamento de informações.
+- Visualização de indicadores.
+- Implementação de regras de negócio.
 
-Sistema de gestão de pessoas, desenvolvido com foco na organização de informações e processos de RH.
+**Tecnologias:** React · JavaScript
 
-### 06. SynerRH Mobile
+---
 
-Aplicativo mobile desenvolvido com React Native e Expo, explorando navegação, componentes e funcionalidades para dispositivos móveis.
+### 04. 🔐 BatPass Mobile
 
-### 07. Movie Finder
+**Aplicativo mobile para geração e avaliação de senhas.**
 
-Aplicação para descoberta de filmes, utilizando React e integração com API externa.
+- Geração de senhas personalizadas.
+- Avaliação de segurança das senhas.
+- Interface desenvolvida para dispositivos móveis.
 
+**Tecnologias:** React Native · Expo · TypeScript
+
+---
+
+### 05. 👩‍💼 SynerRH
+
+**Sistema Web para gestão de pessoas e processos de Recursos Humanos.**
+
+- Organização de informações de colaboradores.
+- Funcionalidades voltadas à gestão de pessoas.
+- Desenvolvimento de interfaces e funcionalidades administrativas.
+
+**Tecnologias:** React · Desenvolvimento Web
+
+---
+
+### 06. 📱 SynerRH Mobile
+
+**Aplicativo mobile para gestão de pessoas.**
+
+- Desenvolvimento de interfaces mobile.
+- Navegação entre telas e componentes.
+- Funcionalidades para dispositivos móveis.
+
+**Tecnologias:** React Native · Expo
+
+---
+
+### 07. 🎬 Movie Finder
+
+**Aplicação Web para pesquisa e descoberta de filmes.**
+
+- Busca e apresentação de informações sobre filmes.
+- Integração com API externa.
+- Desenvolvimento de interface interativa.
+
+**Tecnologias:** React · JavaScript · API REST
+
+---
+
+<div align="center">
+
+**Cada projeto representa uma etapa da minha evolução como desenvolvedora, unindo tecnologia, prática e resolução de problemas.**
+
+</div>
 ---
 
 ## 📚 Desenvolvimento contínuo
