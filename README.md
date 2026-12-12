@@ -29,6 +29,9 @@
 
 ---
 
+
+<div align="center">
+
 ## 👩‍💻 Sobre mim
 
 Sou desenvolvedora de software com formação em **Análise e Desenvolvimento de Sistemas**, graduação em **Administração de Empresas** e pós-graduação em **Gestão Empresarial**.
@@ -41,13 +44,12 @@ Atualmente, direciono minha carreira para o desenvolvimento **Full Stack**, cons
 
 Gosto de transformar problemas reais em soluções digitais funcionais, organizadas e escaláveis.
 
-<div align="center">
-
 **Negócios + Processos + Tecnologia = Soluções**
 
 </div>
 
 ---
+
 
 <div align="center">
 
